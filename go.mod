@@ -1,4 +1,4 @@
-module github.com/username/devvault
+module github.com/Vaathi07/devvault
 
 go 1.23
 
